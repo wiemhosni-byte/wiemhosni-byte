@@ -1,58 +1,81 @@
-## Hi there 👋
 
-<h1 align="center">Hi, I'm Wiem Hosni 🎀</h1>
+<div align="center">
 
-<h3 align="center">Business Computing Student | E-Business</h3>
+# Wiem Hosni
 
-<p align="center">
-  💗 Passionate about Web Development and Digital Technologies.
-  <br>
-  🌸 Always learning, creating and improving my skills.
-</p>
+### Business Computing Student | E-Business
+
+**Web Development • Software Development • Database Management**
+
+[GitHub](https://github.com/wiemhosni-byte) 
+
+</div>
 
 ---
 
-## 🌷 About Me
+## About Me
 
-- 🎓 Business Computing Student at ESEN
-- 💻 Interested in Web Development and Application Development
-- 🌱 Currently improving my programming skills
-- 🎯 My goal is to become a Software Engineer
+I am a Business Computing student specializing in E-Business at ESEN, Tunisia.
 
-## 🎀 Technical Skills
+I am interested in software development, web technologies, and database management. I enjoy learning new technologies and applying my knowledge through practical projects.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,c,mysql" />
-</p>
+My objective is to develop my technical skills and build useful digital solutions.
 
-**Other skills:**
-- SQL / Oracle
+## Technical Skills
+
+**Programming Languages**
+- Java
+- JavaScript
+- Python
+- C
+
+**Web Development**
+- HTML5
+- CSS3
+- JavaScript
+
+**Database**
+- SQL
+- Oracle Database
+
+**Computer Science**
 - Object-Oriented Programming (OOP)
-- Database Management
+- Database Design
+- Problem Solving
 
-## 💻 My Projects
+## Featured Projects
 
-- 🌸 StudyMate – Student Planner
-- 🌐 Web Development Projects
-- ☕ Java Programming Projects
-- 🗄️ Database Projects
+| Project | Description | Technologies |
+|---|---|---|
+| StudyMate | Student Planner Web Application | HTML, CSS, JavaScript |
+| Web Projects | Front-end development projects | HTML, CSS, JS |
+| Java Projects | Programming and OOP exercises | Java |
+| Database Projects | Database design and queries | SQL, Oracle |
 
-## 🌍 Languages
+## Education
 
-- Arabic: Native
-- French: Intermediate
-- English: Intermediate
+**ESEN – Higher School of Digital Economy**
 
-## 💌 Connect With Me
+Business Computing – E-Business
 
-- LinkedIn: Add your LinkedIn URL here
-- GitHub: [@wiemhosni-byte](https://github.com/wiemhosni-byte)
+## Languages
+
+- Arabic — Native
+- French — Intermediate
+- English — Intermediate
+
+## Contact
+
+- GitHub: [wiemhosni-byte](https://github.com/wiemhosni-byte)
+- LinkedIn: [Add your LinkedIn URL]
 
 ---
 
-<p align="center">
-  <i>✨ Learning today, building tomorrow. ✨</i>
-</p>
+<div align="center">
+
+*Always learning. Always building.*
+
+</div>
 
 <!--
 **wiemhosni-byte/wiemhosni-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
